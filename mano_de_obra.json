@@ -1,0 +1,57 @@
+[
+  {
+    "ID": "MO-001",
+    "Rubro": "Recursos Humanos",
+    "Categoria": "Mano de Obra",
+    "Subcategoría": "Jornal Básico",
+    "Denominación": "Oficial especializado",
+    "Unidad": "hs",
+    "Costo Unitario": 5471,
+    "IPEC": 0.01,
+    "Fuente": "Uocra Zona A"
+  },
+  {
+    "ID": "MO-002",
+    "Rubro": "Recursos Humanos",
+    "Categoria": "Mano de Obra",
+    "Subcategoría": "Jornal Básico",
+    "Denominación": "Oficial",
+    "Unidad": "hs",
+    "Costo Unitario": 4679,
+    "IPEC": 0.02,
+    "Fuente": "Uocra Zona A"
+  },
+  {
+    "ID": "MO-003",
+    "Rubro": "Recursos Humanos",
+    "Categoria": "Mano de Obra",
+    "Subcategoría": "Jornal Básico",
+    "Denominación": "Medio Oficial",
+    "Unidad": "hs",
+    "Costo Unitario": 4324,
+    "IPEC": 0.04,
+    "Fuente": "Uocra Zona A"
+  },
+  {
+    "ID": "MO-004",
+    "Rubro": "Recursos Humanos",
+    "Categoria": "Mano de Obra",
+    "Subcategoría": "Jornal Básico",
+    "Denominación": "Ayudante",
+    "Unidad": "hs",
+    "Costo Unitario": 3980,
+    "IPEC": null,
+    "Fuente": "Uocra Zona A"
+  },
+  {
+    "ID": "MO-005",
+    "Rubro": "Recursos Humanos",
+    "Categoria": "Mano de Obra",
+    "Subcategoría": "Jornal Básico",
+    "Denominación": "Sereno",
+    "Unidad": "mes",
+    "Costo Unitario": 723032,
+    "IPEC": null,
+    "Fuente": "Uocra Zona A"
+  }
+]
